@@ -1,3 +1,5 @@
+# still building
+
 # Short Video Looper
 
 Desktop app to build long-form MP4 videos by looping short video clips until the selected audio duration is covered.
