@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging/build
+build/
+dist/
+*.egg-info/
+
+# Logs and temporary artifacts
+*.log
+*.tmp
+*.temp
+
+# App runtime/temp outputs
+temp/
+
+# Pytest/runtime temp folders
+.pytest_cache/
+pytest_temp/
+_pytest_temp/
+pytest-cache-files-*/
+tests_tmp/
+tests_pytest_temp/
+tests/_tmp/
+
+# Optional: ignore tests and test scripts (as requested)
+tests/
+test_*.py
+*_test.py
+
+# Prompt and planning docs (as requested)
+*prompt.md
+auto_test_plan.md
+app_spec_plan.md
+
+# Test output folders
+TestOutput/
+testoutput/
+test_output/
+test-results/
+
+# Local libraries/vendor drops
+lib/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
